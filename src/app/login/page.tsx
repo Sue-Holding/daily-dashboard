@@ -7,11 +7,11 @@ export default function LoginPage() {
 
     if (!session) {
         return (
-            <div className="flex flex-col items-center justify-center min-h-screen bg-pink-950">
-                <p className="text-lg mb-4 text-white">You must log in</p>
+            <div className="flex flex-col items-center justify-center min-h-screen">
+                <p className="text-lg mb-4">You must log in</p>
                 <button 
                     onClick={() => signIn("github")}
-                    className="px-4 py-2 bg-black text-white rounded hover:bg-gray-800"
+                    className="px-4 py-2 bg-black rounded hover:bg-gray-800"
                     >
                     Sign in with GitHib
                 </button>
@@ -19,5 +19,5 @@ export default function LoginPage() {
         );
     }
 
-    return <p>You're loged in</p>;
+    return <p>You're logged in</p>;
 }

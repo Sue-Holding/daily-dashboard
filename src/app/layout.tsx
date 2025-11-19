@@ -22,7 +22,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className={`${geist.variable}`}>
-      <body className="font-sans bg-gray-50">
+      <body className="bg-raspberry-900 text-champagne-100 min-h-screen">
         <TRPCReactProvider>
           <Providers session={undefined}>
             {children}
