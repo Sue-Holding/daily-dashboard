@@ -1,9 +1,23 @@
 "use client";
 
-import { useSession, signIn, signOut } from "next-auth/react";
+import { useSession, signIn} from "next-auth/react";
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+
 
 export default function LoginPage() {
-    const { data: session } = useSession();
+    const { data: session, status } = useSession();
+    const router = useRouter();
+
+    useEffect(() => {
+        if (session) {
+            router.push("/dashboard");
+        }
+    }, [session, router]);
+
+    if (status === "loading") {
+        return <p>Loading...</p>
+    }
 
     if (!session) {
         return (

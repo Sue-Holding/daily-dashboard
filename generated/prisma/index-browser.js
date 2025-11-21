@@ -160,6 +160,23 @@ exports.Prisma.UserScalarFieldEnum = {
   image: 'image'
 };
 
+exports.Prisma.TaskScalarFieldEnum = {
+  id: 'id',
+  title: 'title',
+  completed: 'completed',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+  userId: 'userId'
+};
+
+exports.Prisma.MoodScalarFieldEnum = {
+  id: 'id',
+  mood: 'mood',
+  note: 'note',
+  createdAt: 'createdAt',
+  userId: 'userId'
+};
+
 exports.Prisma.VerificationTokenScalarFieldEnum = {
   identifier: 'identifier',
   token: 'token',
@@ -187,6 +204,8 @@ exports.Prisma.ModelName = {
   Account: 'Account',
   Session: 'Session',
   User: 'User',
+  Task: 'Task',
+  Mood: 'Mood',
   VerificationToken: 'VerificationToken'
 };
 
